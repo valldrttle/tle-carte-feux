@@ -1,20 +1,20 @@
 {
   "version": 2,
-  "last_run_at": "2026-12-06T20:29:03.563963Z",
+  "last_run_at": "2026-12-07T02:32:29.690756Z",
   "last_run_errors": [
-    "EFFIS: 403 Client Error: Forbidden for url: https://maps.effis.emergency.copernicus.eu/effis?service=WFS&version=1.1.0&request=GetFeature&typename=ms%3Amodis.ba.poly&outputformat=SHAPEZIP&srsName=EPSG%3A4326&CQL_FILTER=firedate+%3E%3D+%272026-11-06%27+AND+firedate+%3C%3D+%272026-12-06%27; 403 Client Error: Forbidden for url: https://maps.effis.emergency.copernicus.eu/effis?service=WFS&version=1.1.0&request=GetFeature&typename=ms%3Amodis.ba.poly&outputformat=SHAPEZIP&srsName=EPSG%3A4326&CQL_FILTER=firedate+BETWEEN+%272026-11-06%27+AND+%272026-12-06%27; Le fichier EFFIS dépasse la limite de sécurité de 250 Mio."
+    "EFFIS: 403 Client Error: Forbidden for url: https://maps.effis.emergency.copernicus.eu/effis?service=WFS&version=1.1.0&request=GetFeature&typename=ms%3Amodis.ba.poly&outputformat=SHAPEZIP&srsName=EPSG%3A4326&CQL_FILTER=firedate+%3E%3D+%272026-11-07%27+AND+firedate+%3C%3D+%272026-12-07%27; 403 Client Error: Forbidden for url: https://maps.effis.emergency.copernicus.eu/effis?service=WFS&version=1.1.0&request=GetFeature&typename=ms%3Amodis.ba.poly&outputformat=SHAPEZIP&srsName=EPSG%3A4326&CQL_FILTER=firedate+BETWEEN+%272026-11-07%27+AND+%272026-12-07%27; Le fichier EFFIS dépasse la limite de sécurité de 250 Mio."
   ],
   "active_fires": {
     "source": "NASA FIRMS - VIIRS NOAA-20 NRT",
-    "generated_at": "2026-12-06T20:28:12.876012Z",
-    "period_start": "2026-11-30",
-    "period_end": "2026-12-06",
-    "count": 961,
-    "excluded_low_confidence": 2,
+    "generated_at": "2026-12-07T02:31:39.717057Z",
+    "period_start": "2026-12-01",
+    "period_end": "2026-12-07",
+    "count": 867,
+    "excluded_low_confidence": 1,
     "excluded_non_vegetation": 0,
-    "excluded_probable_industrial": 300,
-    "excluded_known_industrial_sites": 29,
-    "excluded_recurrent_thermal_cells": 271,
+    "excluded_probable_industrial": 251,
+    "excluded_known_industrial_sites": 27,
+    "excluded_recurrent_thermal_cells": 224,
     "geographic_extent": [
       -25.0,
       34.0,
@@ -25,7 +25,7 @@
       "known_sites": 6,
       "history_window_days": 30,
       "recurrent_threshold_distinct_days": 8,
-      "recurrent_cells_in_history": 127,
+      "recurrent_cells_in_history": 117,
       "audit_file": "industrial-thermal.geojson"
     }
   },
