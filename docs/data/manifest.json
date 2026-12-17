@@ -1,15 +1,15 @@
 {
   "version": 2,
-  "last_run_at": "2026-12-17T05:49:26.930272Z",
+  "last_run_at": "2026-12-17T12:59:32.832389Z",
   "last_run_errors": [
-    "EFFIS: 403 Client Error: Forbidden for url: https://maps.effis.emergency.copernicus.eu/effis?service=WFS&version=1.1.0&request=GetFeature&typename=ms%3Amodis.ba.poly&outputformat=SHAPEZIP&srsName=EPSG%3A4326&CQL_FILTER=firedate+%3E%3D+%272026-11-17%27+AND+firedate+%3C%3D+%272026-12-17%27; 403 Client Error: Forbidden for url: https://maps.effis.emergency.copernicus.eu/effis?service=WFS&version=1.1.0&request=GetFeature&typename=ms%3Amodis.ba.poly&outputformat=SHAPEZIP&srsName=EPSG%3A4326&CQL_FILTER=firedate+BETWEEN+%272026-11-17%27+AND+%272026-12-17%27; Le fichier EFFIS dépasse la limite de sécurité de 250 Mio."
+    "EFFIS: 403 Client Error: Forbidden for url: https://maps.effis.emergency.copernicus.eu/effis?service=WFS&version=1.1.0&request=GetFeature&typename=ms%3Amodis.ba.poly&outputformat=SHAPEZIP&srsName=EPSG%3A4326&CQL_FILTER=firedate+%3E%3D+%272026-11-17%27+AND+firedate+%3C%3D+%272026-12-17%27; 403 Client Error: Forbidden for url: https://maps.effis.emergency.copernicus.eu/effis?service=WFS&version=1.1.0&request=GetFeature&typename=ms%3Amodis.ba.poly&outputformat=SHAPEZIP&srsName=EPSG%3A4326&CQL_FILTER=firedate+BETWEEN+%272026-11-17%27+AND+%272026-12-17%27; 502 Server Error: Bad Gateway for url: https://maps.effis.emergency.copernicus.eu/effis?service=WFS&version=1.1.0&request=GetFeature&typename=ms%3Amodis.ba.poly&outputformat=SHAPEZIP&srsName=EPSG%3A4326"
   ],
   "active_fires": {
     "source": "NASA FIRMS - VIIRS NOAA-20 NRT",
-    "generated_at": "2026-12-17T05:48:36.117231Z",
+    "generated_at": "2026-12-17T12:58:42.555155Z",
     "period_start": "2026-12-11",
     "period_end": "2026-12-17",
-    "count": 1091,
+    "count": 1109,
     "excluded_low_confidence": 1,
     "excluded_non_vegetation": 0,
     "excluded_probable_industrial": 268,
