@@ -1,20 +1,20 @@
 {
   "version": 2,
-  "last_run_at": "2026-12-25T10:27:35.448317Z",
+  "last_run_at": "2026-12-25T18:42:55.253994Z",
   "last_run_errors": [
     "EFFIS: 403 Client Error: Forbidden for url: https://maps.effis.emergency.copernicus.eu/effis?service=WFS&version=1.1.0&request=GetFeature&typename=ms%3Amodis.ba.poly&outputformat=SHAPEZIP&srsName=EPSG%3A4326&CQL_FILTER=firedate+%3E%3D+%272026-11-25%27+AND+firedate+%3C%3D+%272026-12-25%27; 403 Client Error: Forbidden for url: https://maps.effis.emergency.copernicus.eu/effis?service=WFS&version=1.1.0&request=GetFeature&typename=ms%3Amodis.ba.poly&outputformat=SHAPEZIP&srsName=EPSG%3A4326&CQL_FILTER=firedate+BETWEEN+%272026-11-25%27+AND+%272026-12-25%27; Le fichier EFFIS dépasse la limite de sécurité de 250 Mio."
   ],
   "active_fires": {
     "source": "NASA FIRMS - VIIRS NOAA-20 NRT",
-    "generated_at": "2026-12-25T10:26:45.992555Z",
+    "generated_at": "2026-12-25T18:42:03.151283Z",
     "period_start": "2026-12-19",
     "period_end": "2026-12-25",
-    "count": 1853,
-    "excluded_low_confidence": 47,
+    "count": 2076,
+    "excluded_low_confidence": 49,
     "excluded_non_vegetation": 0,
-    "excluded_probable_industrial": 159,
+    "excluded_probable_industrial": 162,
     "excluded_known_industrial_sites": 21,
-    "excluded_recurrent_thermal_cells": 138,
+    "excluded_recurrent_thermal_cells": 141,
     "geographic_extent": [
       -25.0,
       34.0,
